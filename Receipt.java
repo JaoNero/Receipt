@@ -27,7 +27,7 @@ public class Receipt{
         double total = productPrice1 + productPrice2 + productPrice3;
         double vat = total*0.07;
         double net = total+vat;
-        double change = customerPaid-vat;
+        double change = customerPaid-net;
         System.out.println(productName1+" : "+productPrice1+" baht");
         System.out.println(productName2+" : "+productPrice2+" baht");
         System.out.println(productName3+" : "+productPrice3+" baht");
